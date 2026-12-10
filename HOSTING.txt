@@ -1,0 +1,2 @@
+WORLD HISTORY: CONNECTIONS & TRANSFORMATIONS
+Extract all files. Open index.html in a browser. For static hosting upload the contents of this folder with index.html at the root. No server or build required. External readings require internet access.
